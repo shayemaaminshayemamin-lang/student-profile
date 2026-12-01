@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Student profile of Mst. Shayema Amin">
+    <title>Mst. Shayema Amin | Student Profile</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f0f4fa;
+            color: #263449;
+            min-height: 100vh;
+        }
+
+        header {
+            background: linear-gradient(135deg, #142c50, #2866a5);
+            color: white;
+            padding: 28px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 28px;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            margin-top: 8px;
+            color: #dceaff;
+            font-size: 14px;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 0 18px;
+        }
+
+        .profile-card {
+            background: white;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 10px 35px rgba(20, 44, 80, 0.10);
+        }
+
+        .profile-top {
+            background: linear-gradient(120deg, #e5efff, #f4f8ff);
+            padding: 35px 20px;
+            text-align: center;
+        }
+
+        .avatar {
+            width: 105px;
+            height: 105px;
+            margin: auto;
+            border-radius: 50%;
+            background: #24558d;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 38px;
+            font-weight: bold;
+            border: 5px solid white;
+            box-shadow: 0 4px 15px #b5c8e0;
+        }
+
+        .profile-top h2 {
+            margin-top: 18px;
+            color: #17385f;
+            font-size: 27px;
+        }
+
+        .profile-top p {
+            color: #63758d;
+            margin-top: 7px;
+        }
+
+        .details {
+            padding: 30px;
+        }
+
+        .details h3 {
+            color: #17385f;
+            font-size: 20px;
+            margin-bottom: 20px;
+            border-left: 4px solid #3478c5;
+            padding-left: 12px;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+        }
+
+        .info-box {
+            background: #f5f8fc;
+            padding: 17px;
+            border-radius: 10px;
+            border: 1px solid #e5ebf3;
+            transition: 0.3s;
+        }
+
+        .info-box:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(20,44,80,0.08);
+        }
+
+        .info-box span {
+            display: block;
+            font-size: 12px;
+            color: #718198;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.7px;
+        }
+
+        .info-box strong {
+            font-size: 15px;
+            color: #263d5c;
+            overflow-wrap: anywhere;
+        }
+
+        .about {
+            margin-top: 28px;
+            padding: 22px;
+            background: #f5f8fc;
+            border-radius: 12px;
+            line-height: 1.8;
+            color: #596b82;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px 15px;
+            color: #718198;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 23px;
+            }
+
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .details {
+                padding: 22px;
+            }
+
+            .profile-top h2 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>STUDENT PROFILE</h1>
+        <p>Personal Academic Portfolio</p>
+    </header>
+
+    <main class="container">
+
+        <section class="profile-card">
+
+            <div class="profile-top">
+                <div class="avatar">SA</div>
+
+                <h2>Mst. Shayema Amin</h2>
+
+                <p>College Student | Humanities Group</p>
+            </div>
+
+            <div class="details">
+
+                <h3>Personal Information</h3>
+
+                <div class="info-grid">
+
+                    <div class="info-box">
+                        <span>Full Name</span>
+                        <strong>Mst. Shayema Amin</strong>
+                    </div>
+
+                    <div class="info-box">
+                        <span>Roll Number</span>
+                        <strong>652</strong>
+                    </div>
+
+                    <div class="info-box">
+                        <span>Class</span>
+                        <strong>Eleven</strong>
+                    </div>
+
+                    <div class="info-box">
+                        <span>Section</span>
+                        <strong>Shapla</strong>
+                    </div>
+
+                    <div class="info-box">
+                        <span>Group</span>
+                        <strong>Humanities</strong>
+                    </div>
+
+                    <div class="info-box">
+                        <span>Academic Year</span>
+                        <strong>2026-2028</strong>
+                    </div>
+
+                    <div class="info-box">
+                        <span>College Name</span>
+                        <strong>
+                            Rajshahi Cantonment Public
+                            School and College
+                        </strong>
+                    </div>
+
+                    <div class="info-box">
+                        <span>Address</span>
+                        <strong>Rajshahi, Bangladesh</strong>
+                    </div>
+
+                </div>
+
+                <div class="about">
+                    <h3>About Me</h3>
+                    <p>
+                        Hello! I am Mst. Shayema Amin.
+                        I am a student of Class Eleven at
+                        Rajshahi Cantonment Public School
+                        and College. I belong to the
+                        Humanities group. I believe in
+                        learning, knowledge and personal
+                        development. My goal is to build
+                        a bright future through education
+                        and hard work.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        © 2026 Mst. Shayema Amin | Student Profile
+        <br>
+        Designed with HTML & CSS
+    </footer>
+
+</body>
+</html>
